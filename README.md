@@ -11,9 +11,14 @@
 
 [Overview](#overview) · [Control modes](#control-modes) · [Architecture](#system-architecture) · [Getting started](#getting-started) · [Acknowledgements](#acknowledgements)
 
-<!-- Optional: add a photo of your prototype or a demo GIF here, once available.
-![Robotic hand demonstration](docs/demo.gif)
--->
+<p align="center">
+  <img src="docs/images/robotic_hand.jpeg"
+       alt="AmazingHand robotic hand" width="350">
+</p>
+
+<p align="center">
+  <em>AmazingHand robotic hand used in this project.</em>
+</p>
 
 ## Overview
 
@@ -56,6 +61,15 @@ OpenCV captures webcam frames and MediaPipe Hands detects hand landmarks. The pr
 Each flexion value is mapped to the corresponding pair of robotic servomotors. The four fingers can therefore move independently; the little finger is not used.
 
 Two visualization windows show the tracked hand and the estimated flexion of each finger in real time.
+
+<p align="center">
+  <img src="docs/images/computer_vision.png"
+       alt="Real-time hand tracking and finger flexion" width="800">
+</p>
+
+<p align="center">
+  <em>Real-time hand tracking and individual finger flexion estimation using MediaPipe and OpenCV.</em>
+</p>
 
 ## System architecture
 
