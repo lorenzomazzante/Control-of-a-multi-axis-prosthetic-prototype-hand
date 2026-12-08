@@ -119,7 +119,9 @@ At the beginning of each EMG session, an OLED display guides the user through ca
 ├── Pilotage_V1.py      # Discrete EMG controller: three hand configurations
 ├── Pilotage_V2.py      # Continuous EMG controller: progressive hand movement
 ├── main.py             # Webcam-based individual finger control
-└── README.md           # Project documentation
+├── README.md           # Project documentation
+└── requirements.txt    # Required dependencies
+
 ```
 
 ## Getting started
