@@ -1,3 +1,7 @@
+# Based on previous academic work initiated by MODJBAFAN Mathieu.
+# Modified for EMG signal acquisition, filtering and calibration.
+# See THIRD_PARTY_NOTICES.md for attribution and licensing details.
+
 from machine import ADC, Pin, PWM, Timer, I2C
 from time import sleep_ms
 import utime
