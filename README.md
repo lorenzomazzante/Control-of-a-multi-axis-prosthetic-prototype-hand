@@ -115,12 +115,14 @@ At the beginning of each EMG session, an OLED display guides the user through ca
 
 ```text
 .
-├── Acquisition_V4.py   # MicroPython firmware: EMG acquisition, calibration and HTTP server
-├── Pilotage_V1.py      # Discrete EMG controller: three hand configurations
-├── Pilotage_V2.py      # Continuous EMG controller: progressive hand movement
-├── main.py             # Webcam-based individual finger control
-├── README.md           # Project documentation
-└── requirements.txt    # Required dependencies
+├── Acquisition_V4.py       # MicroPython firmware: EMG acquisition, calibration and HTTP server
+├── LICENSE
+├── Pilotage_V1.py          # Discrete EMG controller: three hand configurations
+├── Pilotage_V2.py          # Continuous EMG controller: progressive hand movement
+├── main.py                 # Webcam-based individual finger control
+├── README.md               # Project documentation
+├── THIRD_PARTY_NOTICES.md
+└── requirements.txt        # Required dependencies
 
 ```
 
