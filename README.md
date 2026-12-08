@@ -118,29 +118,20 @@ At the beginning of each EMG session, an OLED display guides the user through ca
 - Wi-Fi-enabled Raspberry Pi Pico, two EMG acquisition channels with suitable electrodes, and an SSD1306 I²C OLED display (EMG modes only).
 - Webcam (computer vision mode only).
 
-### 1. Set up the Python environment on the computer
+### 1. Install dependencies
 
-The following example uses Windows PowerShell, consistent with the serial port configuration in the source files. Python 3.11 is a suggested starting point; the exact original dependency versions have not been recorded here.
+Create and activate a Python virtual environment:
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
 ```
 
-For the EMG controllers:
+Install the required dependencies:
 
 ```powershell
-python -m pip install numpy requests rustypot
+python -m pip install -r requirements.txt
 ```
-
-For computer vision (in the same environment or a separate one):
-
-```powershell
-python -m pip install "numpy<2" "mediapipe==0.10.21" "opencv-contrib-python<4.12" rustypot
-```
-
-> The computer vision script uses MediaPipe's legacy Hands API (`mediapipe.python.solutions`). The version above is a compatibility suggestion, not a verified lockfile for this project. Newer MediaPipe releases may not provide that API.
 
 ### 2. Configure the robotic hand
 
