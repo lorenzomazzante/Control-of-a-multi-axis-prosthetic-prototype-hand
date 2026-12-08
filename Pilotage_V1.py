@@ -9,7 +9,7 @@ class Prothese:
         self.MaxSpeed = 7
         self.MinSpeed = 2
         self.MiddlePos = [-2, 10, -4, 1, -10, 1, -8, 3] #valeur spécifiques à la prothese
-        self.URL = "http://192.168.22.11" #il faut verifier l'adresse a haque fois qu'on se connecte au reseau
+        self.URL = "http://xxx.xxx.xx.xx" #il faut verifier l'adresse a haque fois qu'on se connecte au reseau
         (
             self.max1,
             self.max2,
