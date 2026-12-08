@@ -456,7 +456,7 @@ class remote_measure:
         print("Connection to WIFI...")
 
         while not wlan.isconnected():
-            wlan.connect("Wifi124","lolo2003")
+            wlan.connect("XXXXXXXX","xxxxxxxx")
 
             for i in range(5):
                 if wlan.isconnected():
