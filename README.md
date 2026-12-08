@@ -223,5 +223,9 @@ This is an experimental academic prototype, not a clinically validated prostheti
 
 ## License
 
-The license for the original contributions in this repository has not yet been established. Third-party code and materials remain subject to their respective licenses and attribution requirements. See the upstream repositories above for their license information.
+Original contributions are licensed under the
+[Apache License 2.0](LICENSE).
+
+Third-party code and acknowledgements are documented in
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
