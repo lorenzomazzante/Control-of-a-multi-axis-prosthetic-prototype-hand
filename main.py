@@ -1,3 +1,14 @@
+# SPDX-License-Identifier: Apache-2.0 AND MIT
+#
+# Servo control adapted from AmazingHand by Pollen Robotics.
+# Hand tracking adapted from Hand Tracker by Florian Trautweiler.
+# Copyright (c) 2024 Florian Trautweiler (MIT-licensed portions).
+#
+# Modified for individual finger flexion estimation
+# and robotic hand control.
+#
+# See LICENSE and THIRD_PARTY_NOTICES.md.
+
 import time
 
 import cv2
