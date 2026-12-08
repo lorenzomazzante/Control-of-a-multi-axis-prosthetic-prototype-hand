@@ -15,7 +15,7 @@ class Prothese:
         self.MiddlePos = [-2, 10, -4, 1, -10, 1, -8, 3]
 
         # Adresse du Raspberry Pi Pico (verifier a chaque conexion)
-        self.URL = "http://192.168.22.11"  
+        self.URL = "http://xxx.xxx.xx.xx"  
 
         # --- Parametres du controle continu ---
         self.DeadZone = 0.05
