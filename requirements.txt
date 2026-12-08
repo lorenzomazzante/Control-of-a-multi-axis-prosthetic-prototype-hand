@@ -1,0 +1,9 @@
+# PC-side dependencies (Python 3.11 or 3.12 recommended)
+# EMG control and computer vision
+numpy<2
+requests
+rustypot
+
+# Computer vision: legacy MediaPipe Hands API
+mediapipe==0.10.21
+opencv-contrib-python<4.12
