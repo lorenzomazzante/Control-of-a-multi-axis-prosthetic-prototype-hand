@@ -1,3 +1,8 @@
+# Based on previous academic work initiated by MODJBAFAN Mathieu.
+# Servo control adapted from AmazingHand by Pollen Robotics.
+# Modified for continuous proportional EMG control.
+# See THIRD_PARTY_NOTICES.md for attribution and licensing details.
+
 from time import sleep, monotonic
 import numpy as np
 
