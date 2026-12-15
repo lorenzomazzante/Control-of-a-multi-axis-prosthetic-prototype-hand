@@ -2,7 +2,7 @@
 
 ## Previous academic work
 
-MODJBAFAN Mathieu — original academic work, reproduced and adapted with permission. Reuse remains subject to the scope of that permission.
+MODJBAFAN Mathieu — original academic work, reproduced and adapted with permission.
 
 ## AmazingHand — Pollen Robotics
 
